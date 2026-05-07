@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: nexisx-biogenetica
+    runtime: docker
+    plan: free
+    autoDeploy: true
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: BASE_PATH
+        value: /
+      - key: PYTHONUNBUFFERED
+        value: "1"

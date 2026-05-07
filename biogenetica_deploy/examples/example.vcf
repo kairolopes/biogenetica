@@ -1,0 +1,12 @@
+##fileformat=VCFv4.2
+##reference=GRCh38
+##INFO=<ID=GENE,Number=1,Type=String,Description=Gene>
+##INFO=<ID=Consequence,Number=1,Type=String,Description=Consequence>
+##INFO=<ID=HGVSc,Number=1,Type=String,Description=HGVSc>
+##INFO=<ID=HGVSp,Number=1,Type=String,Description=HGVSp>
+##INFO=<ID=CLNSIG,Number=1,Type=String,Description=ClinVar>
+##FORMAT=<ID=GT,Number=1,Type=String,Description=Genotype>
+##FORMAT=<ID=DP,Number=1,Type=Integer,Description=Depth>
+##FORMAT=<ID=AD,Number=R,Type=Integer,Description=Allele depths>
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	SAMPLE
+17	43045702	.	G	A	99	PASS	GENE=TP53;Consequence=missense_variant;HGVSc=c.743G>A;HGVSp=p.Arg248Gln;CLNSIG=Pathogenic	GT:DP:AD	0/1:76:38,38

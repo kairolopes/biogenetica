@@ -1,0 +1,17 @@
+[Unit]
+Description=Sara Exoma Platform - NexisX Biogenetica
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/data/.openclaw/workspace
+Environment=BASE_PATH=/biogenetica
+ExecStart=/usr/bin/python3 /data/.openclaw/workspace/app/server.py
+Restart=always
+RestartSec=3
+User=node
+StandardOutput=append:/data/.openclaw/workspace/.sara-service.log
+StandardError=append:/data/.openclaw/workspace/.sara-service.log
+
+[Install]
+WantedBy=multi-user.target

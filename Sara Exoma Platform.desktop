@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Sara Exoma Platform
+Comment=Análise conversacional de VCF e TSV em /biogenetica
+Exec=/data/.openclaw/workspace/start_sara.sh
+Icon=utilities-terminal
+Terminal=true
+Categories=Science;MedicalSoftware;
