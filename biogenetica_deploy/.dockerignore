@@ -1,7 +1,0 @@
-.git
-.openclaw
-__pycache__/
-*.pyc
-data/
-.sara.pid
-.sara.log

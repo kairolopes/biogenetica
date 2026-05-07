@@ -1,2 +1,0 @@
-Chrom	Pos	Ref	Alt	Gene	Transcript	Consequence	HGVSc	HGVSp	Zygosity	AF	DP	ClinVar	CADD
-2	166889615	C	T	SCN2A	NM_001040143.3	missense_variant	c.4765G>A	p.Arg1589His	Heterozigota	0.00002	84	VUS	26.7
